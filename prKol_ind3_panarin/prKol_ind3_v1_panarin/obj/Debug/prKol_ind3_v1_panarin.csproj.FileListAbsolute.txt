@@ -1,0 +1,8 @@
+C:\Users\st305a05\OneDrive\Рабочий стол\prKol_ind3_panarin\prKol_ind3_v1_panarin\bin\Debug\prKol_ind3_v1_panarin.exe.config
+C:\Users\st305a05\OneDrive\Рабочий стол\prKol_ind3_panarin\prKol_ind3_v1_panarin\bin\Debug\prKol_ind3_v1_panarin.exe
+C:\Users\st305a05\OneDrive\Рабочий стол\prKol_ind3_panarin\prKol_ind3_v1_panarin\bin\Debug\prKol_ind3_v1_panarin.pdb
+C:\Users\st305a05\OneDrive\Рабочий стол\prKol_ind3_panarin\prKol_ind3_v1_panarin\obj\Debug\prKol_ind3_v1_panarin.csproj.AssemblyReference.cache
+C:\Users\st305a05\OneDrive\Рабочий стол\prKol_ind3_panarin\prKol_ind3_v1_panarin\obj\Debug\prKol_ind3_v1_panarin.csproj.SuggestedBindingRedirects.cache
+C:\Users\st305a05\OneDrive\Рабочий стол\prKol_ind3_panarin\prKol_ind3_v1_panarin\obj\Debug\prKol_ind3_v1_panarin.csproj.CoreCompileInputs.cache
+C:\Users\st305a05\OneDrive\Рабочий стол\prKol_ind3_panarin\prKol_ind3_v1_panarin\obj\Debug\prKol_ind3_v1_panarin.exe
+C:\Users\st305a05\OneDrive\Рабочий стол\prKol_ind3_panarin\prKol_ind3_v1_panarin\obj\Debug\prKol_ind3_v1_panarin.pdb

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v7.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v7.0": {
+      "prKol_ind3_v4_panarin/1.0.0": {
+        "runtime": {
+          "prKol_ind3_v4_panarin.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "prKol_ind3_v4_panarin/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
